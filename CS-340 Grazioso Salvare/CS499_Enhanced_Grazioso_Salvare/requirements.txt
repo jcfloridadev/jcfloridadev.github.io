@@ -1,0 +1,8 @@
+pymongo
+dash
+dash-leaflet
+pandas
+plotly
+jupyter
+ipykernel
+pytest
