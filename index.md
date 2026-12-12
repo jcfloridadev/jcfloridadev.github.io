@@ -1,8 +1,3 @@
-
----
-layout: default
----
-
 # Computer Science ePortfolio
 
 **Justin Carlo Florida**
