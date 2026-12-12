@@ -128,7 +128,7 @@ The WeightTracker application allows users to record weight entries, manage weig
 - [View Original Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-360%20WeightTracker/CS360_Original_WeightTracker)
 - [View Enhanced Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-360%20WeightTracker/CS499_Enhanced_WeightTracker)
 - [View Enhanced Project README](https://github.com/jcfloridadev/jcfloridadev.github.io/blob/main/CS-360%20WeightTracker/CS499_Enhanced_WeightTracker/README.md)
-- [Read Enhancement Narrative Online](software-engineering.html)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/software-engineering.html)
 - [Download Enhancement Narrative (Word Document)](CS-360%20WeightTracker/CS%20499%20Final%20Project%20-%20Software%20Design%20and%20Engineering%20-%20Justin%20Carlo%20Florida.docx)
 
 ---
@@ -164,7 +164,7 @@ The ABCU Advising Assistance Program helps academic advisors organize, search, a
 - [View Original Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS300_Original_ABCU_Advising_Program)
 - [View Enhanced Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS499_Enhanced_ABCU_Advising_Program)
 - [View Enhanced Project README](https://github.com/jcfloridadev/jcfloridadev.github.io/blob/main/CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS499_Enhanced_ABCU_Advising_Program/README.md)
-- [Read Enhancement Narrative Online](algorithms.html)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/algorithms.html)
 - [Download Enhancement Narrative (Word Document)](CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS%20499%20Final%20Project%20-%20Algorithms%20and%20Data%20Structures%20-%20Justin%20Carlo%20Florida.docx)
 
 ---
@@ -200,7 +200,7 @@ The Grazioso Salvare dashboard supports the retrieval, filtering, and visualizat
 - [View Original Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-340%20Grazioso%20Salvare/CS340_Original_Grazioso_Salvare)
 - [View Enhanced Artifact](https://github.com/jcfloridadev/jcfloridadev.github.io/tree/main/CS-340%20Grazioso%20Salvare/CS499_Enhanced_Grazioso_Salvare)
 - [View Enhanced Project README](https://github.com/jcfloridadev/jcfloridadev.github.io/blob/main/CS-340%20Grazioso%20Salvare/CS499_Enhanced_Grazioso_Salvare/README.md)
-- [Read Enhancement Narrative Online](databases.html)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/databases.html)
 - [Download Enhancement Narrative (Word Document)](CS-340%20Grazioso%20Salvare/CS%20499%20Final%20Project%20-%20Databases%20-%20Justin%20Carlo%20Florida.docx)
 
 ---
