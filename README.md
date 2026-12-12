@@ -42,6 +42,7 @@ Completed enhancements include reusable input validation, weight-change calculat
 - [Original Artifact](CS-360%20WeightTracker/CS360_Original_WeightTracker)
 - [Enhanced Artifact](CS-360%20WeightTracker/CS499_Enhanced_WeightTracker)
 - [Enhanced Project README](CS-360%20WeightTracker/CS499_Enhanced_WeightTracker/README.md)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/software-engineering.html)
 - [Enhancement Narrative](CS-360%20WeightTracker/CS%20499%20Final%20Project%20-%20Software%20Design%20and%20Engineering%20-%20Justin%20Carlo%20Florida.docx)
 
 ### 2. Algorithms and Data Structures
@@ -57,6 +58,7 @@ Completed enhancements include prerequisite graph implementation, cycle detectio
 - [Original Artifact](CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS300_Original_ABCU_Advising_Program)
 - [Enhanced Artifact](CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS499_Enhanced_ABCU_Advising_Program)
 - [Enhanced Project README](CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS499_Enhanced_ABCU_Advising_Program/README.md)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/algorithms.html)
 - [Enhancement Narrative](CS-300%20ABCU%20Advising%20-%20Course%20Planner/CS%20499%20Final%20Project%20-%20Algorithms%20and%20Data%20Structures%20-%20Justin%20Carlo%20Florida.docx)
 
 ### 3. Databases
@@ -72,6 +74,7 @@ Completed enhancements include database indexing, query optimization, schema imp
 - [Original Artifact](CS-340%20Grazioso%20Salvare/CS340_Original_Grazioso_Salvare)
 - [Enhanced Artifact](CS-340%20Grazioso%20Salvare/CS499_Enhanced_Grazioso_Salvare)
 - [Enhanced Project README](CS-340%20Grazioso%20Salvare/CS499_Enhanced_Grazioso_Salvare/README.md)
+- [Read Enhancement Narrative Online](https://jcfloridadev.github.io/databases.html)
 - [Enhancement Narrative](CS-340%20Grazioso%20Salvare/CS%20499%20Final%20Project%20-%20Databases%20-%20Justin%20Carlo%20Florida.docx)
 
 ## Professional Interests
